@@ -2256,6 +2256,7 @@ cp "_temp/THE LEGEND OF ZELDA#B6A9D9FD#2#1#ED4C917E_ciByRGBA$EXT" "$PORT/objects
 cp "_temp/THE LEGEND OF ZELDA#59901098#0#2_all$EXT" "$PORT/objects/object_link_boy/gLinkAdultHookshotChainTex$EXT"
 cp "_temp/THE LEGEND OF ZELDA#DA440AB0#2#1#D7B89880_ciByRGBA$EXT" "$PORT/objects/object_link_boy/gLinkAdultHookshotDesignTex$EXT"
 cp "_temp/THE LEGEND OF ZELDA#500F0BBA#2#1#F92EE0BE_ciByRGBA$EXT" "$PORT/objects/object_link_boy/gLinkAdultHookshotHandleTex$EXT"
+cp "_temp/THE LEGEND OF ZELDA#F2555ED2#0#2_all$EXT" "$PORT/objects/object_link_boy/gLinkAdultHookshotMetalTex$EXT"
 cp "_temp/THE LEGEND OF ZELDA#7F8D7661#4#1_all$EXT" "$PORT/objects/object_link_boy/gLinkAdultHookshotReticleTex$EXT"
 cp "_temp/THE LEGEND OF ZELDA#05C8E5AA#0#2_all$EXT" "$PORT/objects/object_link_boy/gLinkAdultHoverBootsFeatherTex$EXT"
 cp "_temp/THE LEGEND OF ZELDA#FA588443#0#2_all$EXT" "$PORT/objects/object_link_boy/gLinkAdultHoverBootsHeelTex$EXT"
