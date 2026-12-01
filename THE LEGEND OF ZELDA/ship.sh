@@ -3185,6 +3185,7 @@ cp "_temp/THE LEGEND OF ZELDA#2F9D078C#0#2_all$EXT" "$PORT/objects/object_toki_o
 cp "_temp/THE LEGEND OF ZELDA#56D26BD4#2#1#6B3D50F8_ciByRGBA$EXT" "$PORT/objects/object_toki_objects/object_toki_objects_Tex_006FC0$EXT"
 cp "_temp/THE LEGEND OF ZELDA#AD592D60#4#0_all$EXT" "$PORT/objects/object_toki_objects/object_toki_objects_Tex_0045C0$EXT"
 cp "_temp/THE LEGEND OF ZELDA#0777B47F#0#2_all$EXT" "$PORT/objects/object_toki_objects/object_toki_objects_Tex_0055C0$EXT"
+cp "_temp/THE LEGEND OF ZELDA#8825F4FB#0#2_all$EXT" "$PORT/objects/object_torch2/object_torch2Tex_0041C0$EXT"
 cp "_temp/THE LEGEND OF ZELDA#DFABDBBF#3#2_all$EXT" "$PORT/objects/object_torch2/object_torch2Tex_0043C0$EXT"
 cp "_temp/THE LEGEND OF ZELDA#21715E83#2#1#CD8DAE90_ciByRGBA$EXT" "$PORT/objects/object_toryo/object_toryo_Tex_001060$EXT"
 cp "_temp/THE LEGEND OF ZELDA#B084B483#2#1#4FCE5492_ciByRGBA$EXT" "$PORT/objects/object_toryo/object_toryo_Tex_001160$EXT"
