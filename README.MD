@@ -90,7 +90,7 @@ Optional (but recommended) settings:
 ## Ship of Harkinian
 
 > [!NOTE]
-> O2R files go into the `mods` directory. The order in which mods are loaded can be modified by changing file names. Release files have the `alt/` path prepended, which requires unhiding the menu pressing `Escape` and enabling `Use Alternate Assets` while in-game. Alternatively, press `Tab` to toggle the textures.
+> O2R files go into the `mods` directory. Press `Tab` to toggle HD textures while running the game. Press `Escape` to open the settings menu, which contains a mod menu to manage currently installed mods.
 
 If you wish to generate ready to use textures from source, you are required to download and run [retro](https://github.com/HarbourMasters/retro/releases/latest).
 
@@ -98,9 +98,9 @@ If you wish to generate ready to use textures from source, you are required to d
 
 ### Optional: Update manifest.json
 
-This repo contains a `manifest.json`, which may be required to be updated when a new Ghostship build is released.
+This repo contains a `manifest.json`, which may be required to be updated when a new Ship of Harkinian build is released.
 
-1. Install Ghostship by generating as many `.o2r` files as possible using supported ROMs. Check the Ghostship readme for supported versions.
+1. Install Ship of Harkinian by generating as many `.o2r` files as possible using supported ROMs. Check the Ship of Harkinian readme for supported versions.
 2. Using retro, click `Create OTR / O2R --> Replace Textures --> No`, then select all available `.o2r` files at the same time. This will extract the textures from all archives and generates a `manifest.json`.
 3. The compiled `manifest.json` needs to be copied into the directory that contains HD textures, mirroring the file structure of the extracted files.
 
